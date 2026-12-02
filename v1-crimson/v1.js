@@ -1,7 +1,7 @@
 (()=>{const {C,$,$$,esc,pad}=U;
 const pal={bg1:'#2a0509',bg2:'#0b0b0b',a1:'#8b0d1a',a2:'#ff5a6a',a3:'#f5f2ed',sweater:'#f5f2ed',sweater2:'#cfc8bb',goggle:'#f5f2ed'};
 const nm=C.name.split(' ');$('#nA').textContent=nm[0];$('#nB').textContent=nm[1]||'';
-$('#photo').innerHTML=U.photo(pal);$('#heroRole').textContent=C.roleEn;$('#statement').textContent=C.hero.statement;
+$('#photo').innerHTML=U.photo(pal,'poster');$('#heroRole').textContent=C.roleEn;$('#statement').textContent=C.hero.statement;
 $('#mq').innerHTML=Array(2).fill(['3D DESIGN','WEB DESIGN','PRESENTATIONS','MOTION','BRANDING'].map(t=>`<span>${t}</span><span style="color:#0b0b0b">/</span>`).join('')).join('');
 $('#aboutT').textContent=C.about.title;$('#aboutP1').textContent=C.about.body[0];$('#aboutP2').textContent=C.about.body[1];
 $('#facts').innerHTML=C.about.facts.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('');

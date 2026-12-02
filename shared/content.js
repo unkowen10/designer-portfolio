@@ -7,7 +7,9 @@ window.CONTENT = {
   roleEn: "3D · Web · Presentation Designer",
   city: "القاهرة، مصر",
   year: 2027,
-  photo: "",                    // e.g. "assets/me.png" (cutout PNG). Empty = art-directed portrait
+  photo: "../shared/me-crop.jpg",     // title-free editorial poster crop (default portrait frame)
+  photoPoster: "../shared/me-poster.jpg", // full poster with TAHA title (poster-hero variants)
+  photoFace: "../shared/me-face.jpg",   // square head crop (round / center frames)
   email: "",                    // e.g. "hello@domain.com" (enables the contact form mailto)
   whatsapp: "",                 // e.g. "https://wa.me/20XXXXXXXXXX"
   github: "https://github.com/unkowen10",

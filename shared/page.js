@@ -3,7 +3,7 @@ const I={cube:'<path d="M12 2l9 5v10l-9 5-9-5V7z M12 12l9-5M12 12v10M12 12L3 7"/
 const nm=C.name.split(' ');
 $('#nav').innerHTML=[['#about','عني'],['#work','أعمال'],['#skills','مهارات'],['#process','شغل'],['#words','آراء']].map(([h,t])=>`<a href="${h}">${t}</a>`).join('');
 $('#nA').textContent=nm[0];$('#nB').textContent=nm[1]||'';$('#lead').textContent=C.hero.sub;
-$('#photo').innerHTML=U.photo({sweater:T.sw1||'#f4f1ea',sweater2:T.sw2||'#cfc8bb'});
+const hr=$('.hero');$('#photo').innerHTML=U.photo({sweater:T.sw1||'#f4f1ea',sweater2:T.sw2||'#cfc8bb'},hr&&hr.dataset.hero);
 $('#mini').innerHTML=C.stats.slice(0,3).map(s=>`<li><b><span data-count="${s.n}">0</span>${s.suffix}</b><em>${esc(s.label)}</em></li>`).join('');
 $('#avTx').textContent=C.available?'متاح لشغل جديد':'مشغول حاليًا';
 $('#aboutT').textContent=C.about.title;$('#aboutP1').textContent=C.about.body[0];$('#aboutP2').textContent=C.about.body[1];
@@ -11,6 +11,7 @@ $('#facts').innerHTML=C.about.facts.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)
 $('#stats').innerHTML=C.stats.map(s=>`<div class="st" data-rv><b><span data-count="${s.n}">0</span><i>${s.suffix}</i></b><em>${esc(s.label)}</em></div>`).join('');
 const P=T.art||{bg1:'#222',bg2:'#111',a1:'#fff',a2:'#ccc',a3:'#f80'};
 $('#works').innerHTML=C.projects.map((p,i)=>`<article class="wc" data-rv><div class="th">${Art.svg(p.kind,p.seed,P)}</div><div class="wi"><div class="wt"><span>${pad(i+1)}</span><span>${p.year}</span></div><h3>${esc(p.title)}</h3><p>${esc(p.role)}. ${esc(p.blurb)}</p><div class="tg">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>${p.url?`<a class="go" href="${p.url}" target="_blank" rel="noopener">افتح المشروع &#8592;</a>`:''}</div></article>`).join('');
+const mq=$('#mq');if(mq){const items=C.services.map(x=>esc(x.t)).concat(['3D','WEB','DECKS']);mq.innerHTML=Array(2).fill(items.map(t=>`<span>${t}</span><i></i>`).join('')).join('');}
 const ik=['cube','web','deck'];$('#svc').innerHTML=C.services.map((s,i)=>`<div class="sv" data-rv><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[ik[i%3]]}</svg></span><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></div>`).join('');
 $('#sk').innerHTML=C.skills.map(s=>`<li class="sl" data-rv style="--v:${s.level}%"><div class="hd"><b>${esc(s.name)}</b><small>${esc(s.note)}</small><span>${s.level}</span></div><div class="rail"><div class="val"></div></div></li>`).join('');
 $('#steps').innerHTML=C.process.map((s,i)=>`<li data-rv><b>${pad(i+1)}</b><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></li>`).join('');

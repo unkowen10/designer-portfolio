@@ -24,3 +24,10 @@ input,textarea{background:var(--gc);border:1px solid var(--gl2);-webkit-backdrop
 .name{text-shadow:0 0 60px color-mix(in srgb,var(--acc) 35%,transparent)}
 .wc,.sv,.st,.tq,.cpanel,.ph,.card{border-style:solid!important}
 @supports not (backdrop-filter:blur(1px)){.wc,.sv,.st,.tq,.cpanel,.ph{background-color:color-mix(in srgb,var(--bg) 80%,var(--fg))}}
+
+/* upgrade pass 2 */
+.chip{background:var(--gc);border:1px solid var(--gl);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.mqw{background:color-mix(in srgb,var(--acc) 8%,transparent)}
+.ph{transition:box-shadow .4s,border-color .4s}
+.pw:hover .ph{box-shadow:var(--gs),0 0 46px color-mix(in srgb,var(--acc) 35%,transparent);border-color:color-mix(in srgb,var(--acc) 45%,transparent)}
+.steps li{border:1px solid var(--gl);border-top:2px solid var(--acc)}

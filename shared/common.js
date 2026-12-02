@@ -4,7 +4,7 @@ const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 window.U={C,$,$$,rm,
  esc:s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m])),
  pad:n=>String(n).padStart(2,'0'),
- photo(pal,cls){return C.photo?`<img class="${cls||''}" src="${C.photo}" alt="${C.nameEn}" width="600" height="760">`:Art.portrait(pal||{})},
+ photo(pal,hero){const src=hero==='poster'?C.photoPoster:(hero==='center'?C.photoFace:C.photo);return src?`<img src="${src}" alt="${C.nameEn}" width="1024" height="1280">`:Art.portrait(pal||{})},
  reveal(){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});$$('[data-rv]').forEach((el,i)=>{el.style.setProperty('--d',(i%4)*70+'ms');if(rm)el.classList.add('in');else io.observe(el)})},
  counters(){$$('[data-count]').forEach(el=>{const to=+el.dataset.count,io=new IntersectionObserver(es=>{if(es[0].isIntersecting){io.disconnect();if(rm){el.textContent=to;return}let c=0;const t=setInterval(()=>{c+=Math.max(1,Math.ceil(to/40));if(c>=to){c=to;clearInterval(t)}el.textContent=c},30)}});io.observe(el)})},
  form(f){if(!f)return;const note=$('.form-note',f);const rules={name:v=>v.trim().length>=2||'اكتب اسمك',contact:v=>/^\S+@\S+\.\S+$/.test(v.trim())||/^\+?\d[\d\s-]{8,}$/.test(v.trim())||'إيميل أو رقم صح',msg:v=>v.trim().length>=10||'اكتب 10 حروف على الأقل'};
