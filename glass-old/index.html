@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تيتو سومو — 3D ومواقع وبرزنتيشن</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700;900&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dock" id="dock"></div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-in">
+    <div class="name n1">تيتو</div>
+    <div class="name n2">سومو</div>
+    <span class="hero-en mono">TITO SUMO — 3D / WEB / DECKS</span>
+
+    <figure class="cut" id="photoSlot">
+      <img id="photoImg" alt="Tito Sumo" hidden>
+      <div class="ph" id="photoPh">
+        <svg viewBox="0 0 300 380" aria-hidden="true">
+          <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b48c"/><stop offset="1" stop-color="#a8704f"/></linearGradient></defs>
+          <path d="M20 380c0-80 50-120 130-120s130 40 130 120z" fill="#f4f1ea"/>
+          <rect x="118" y="210" width="64" height="60" rx="26" fill="url(#sk)"/>
+          <ellipse cx="150" cy="140" rx="68" ry="84" fill="url(#sk)"/>
+          <path d="M80 118c-8-60 36-90 72-86 44 2 76 36 68 90-18-30-46-42-70-42s-52 12-70 38z" fill="#2b1810"/>
+          <rect x="76" y="124" width="148" height="40" rx="20" fill="#f4f1ea"/><rect x="86" y="130" width="128" height="28" rx="14" fill="#1c1c1c"/>
+        </svg>
+        <span class="mono">[ صورتك هنا — قص بدون خلفية PNG ]</span>
+      </div>
+    </figure>
+
+    <div class="folders">
+      <a class="folder f-tools" href="#work3d"><i class="tab"></i><div class="fb"><div class="stack"><b class="clay c-blue">3D</b><b class="clay c-green">&lt;/&gt;</b><b class="clay c-orange">▶</b><b class="clay c-pink">✦</b></div><h3>الأدوات اللي بنبني بيها</h3><p class="mono">Blender · Figma · Code · Slides</p></div></a>
+      <a class="folder f-proj" href="#web"><i class="tab"></i><div class="fb"><h3>المشاريع</h3><p>مجسمات، مواقع، وعروض. كلها هنا</p><span class="mono">VIEW ALL ↗</span></div></a>
+      <a class="folder f-stat" href="#about"><i class="tab"></i><div class="fb"><h3><b data-count="20">0</b>+ مشروع</h3><p>مليان تفاصيل ونجاح</p></div></a>
+      <a class="folder f-idea" href="#contact"><i class="tab"></i><div class="fb"><h3>عندك فكرة؟</h3><p>كلمني ونطلّعها سوا</p><span class="mono">TALK ↗</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+  <p class="big-line rv">في <span class="en">Tito</span> <b class="clay sm c-blue">3D</b> بنحوّل الأفكار لمجسمات <b class="clay sm c-orange">◆</b> ومواقع <b class="clay sm c-green">&lt;/&gt;</b> وعروض <b class="clay sm c-pink">▤</b> <span class="faded">وشغل بيتحس.</span></p>
+  <i class="fl clay c-green" style="top:8%;left:6%">N</i><i class="fl clay c-blue" style="top:60%;left:12%;--d:-2s">✦</i><i class="fl clay c-orange" style="top:14%;right:8%;--d:-4s">▶</i><i class="fl clay c-pink" style="bottom:10%;right:14%;--d:-1s">◉</i>
+</section>
+
+<!-- 3D -->
+<section class="sec" id="work3d">
+  <h2 class="hd rv">شغل <span class="hl">3D</span><i class="clay sm c-blue">3D</i></h2>
+  <p class="sub rv">مجسمات ومشاهد ورندرات. كل فولدر مكان لشغلانة.</p>
+  <div class="fgrid" id="grid3d"></div>
+</section>
+
+<!-- WEB -->
+<section class="sec" id="web">
+  <h2 class="hd rv">مواقع <span class="hl">بتتحرك</span><i class="clay sm c-green">&lt;/&gt;</i></h2>
+  <p class="sub rv">اضغط على الفولدر يفتح الموقع لايف.</p>
+  <div class="fgrid two" id="gridWeb"></div>
+</section>
+
+<!-- DECKS -->
+<section class="sec" id="decks">
+  <h2 class="hd rv">برزنتيشن <span class="hl">تحكي قصة</span><i class="clay sm c-orange">▤</i></h2>
+  <p class="sub rv">شرايح مترتبة. اسحب يمين وشمال.</p>
+  <div class="rail" id="railDecks"></div>
+</section>
+
+<!-- WHY -->
+<section class="why" id="about">
+  <h2 class="mega rv">ليه نضيع وقت<span class="q">؟؟؟؟؟؟</span></h2>
+  <div class="why-g">
+    <div class="note rv"><b>فكرة</b><span>نسمعك الأول</span></div>
+    <div class="note rv"><b>سكتش</b><span>نرسم الاتجاه</span></div>
+    <div class="note rv"><b>تصميم</b><span>نبني الشكل</span></div>
+    <div class="note rv"><b>تسليم</b><span>ونطلّعه لايف</span></div>
+  </div>
+  <ul class="chips" id="skills"></ul>
+  <p class="bio rv">أنا تيتو. بصمّم وببني حاجات شكلها قوي وشغالة صح. <small class="mono">(نص مبدئي، هنعدله بكلامك)</small></p>
+  <i class="fl clay c-orange" style="top:10%;left:7%">◆</i><i class="fl clay c-blue" style="bottom:12%;right:6%;--d:-3s">3D</i>
+</section>
+
+<!-- CONTACT -->
+<section class="cta" id="contact">
+  <div class="cta-in">
+    <span class="mono">[ CONTACT ]</span>
+    <h2 class="rv">كلمني دلوقتي <br>ونحط <span class="hl">النقط</span> عالحروف</h2>
+    <div class="links">
+      <a class="btn" href="#" id="lnkMail">إيميل ↗</a>
+      <a class="btn ghost" href="#" id="lnkWa">واتساب ↗</a>
+      <a class="btn ghost" href="https://github.com/unkowen10" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+<footer class="foot mono"><span>© 2027 TITO SUMO</span><span>3D · WEB · DECKS</span></footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

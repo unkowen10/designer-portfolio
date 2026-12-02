@@ -1,0 +1,24 @@
+(()=>{const {C,$,$$,esc,pad}=U;
+const pal={bg1:'#2a0509',bg2:'#0b0b0b',a1:'#8b0d1a',a2:'#ff5a6a',a3:'#f5f2ed',sweater:'#f5f2ed',sweater2:'#cfc8bb',goggle:'#f5f2ed'};
+const nm=C.name.split(' ');$('#nA').textContent=nm[0];$('#nB').textContent=nm[1]||'';
+$('#photo').innerHTML=U.photo(pal);$('#heroRole').textContent=C.roleEn;$('#statement').textContent=C.hero.statement;
+$('#mq').innerHTML=Array(2).fill(['3D DESIGN','WEB DESIGN','PRESENTATIONS','MOTION','BRANDING'].map(t=>`<span>${t}</span><span style="color:#0b0b0b">/</span>`).join('')).join('');
+$('#aboutT').textContent=C.about.title;$('#aboutP1').textContent=C.about.body[0];$('#aboutP2').textContent=C.about.body[1];
+$('#facts').innerHTML=C.about.facts.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('');
+$('#stats').innerHTML=C.stats.map(s=>`<div class="stat" data-rv><b><span data-count="${s.n}">0</span><i>${s.suffix}</i></b><span>${esc(s.label)}</span></div>`).join('');
+const P={bg1:'#3a0710',bg2:'#0b0b0b',a1:'#8b0d1a',a2:'#ff6b7a',a3:'#f5f2ed'};
+const art=(p)=>Art.svg(p.kind,p.seed,P);
+$('#rows').innerHTML=C.projects.map((p,i)=>{const inner=`<span class="no">${pad(i+1)}</span><h3>${esc(p.title)}</h3><span class="meta mono"><span>${p.year}</span><span>${esc(p.en)}</span></span>
+<div class="more"><div><div class="tags">${p.tags.map(t=>`<span class="mono">${esc(t)}</span>`).join('')}</div><p>${esc(p.role)}. ${esc(p.blurb)}</p></div></div><div class="thumb">${art(p)}</div>`;
+return `<li class="row" data-rv data-i="${i}">${p.url?`<a href="${p.url}" target="_blank" rel="noopener" aria-label="${esc(p.title)} (يفتح في تبويب جديد)">${inner}</a>`:`<div class="r" tabindex="0">${inner}</div>`}</li>`}).join('');
+const peek=$('#peek');
+$$('.row').forEach(r=>{const p=C.projects[r.dataset.i];r.addEventListener('mouseenter',()=>{peek.innerHTML=art(p);peek.classList.add('on')});r.addEventListener('mouseleave',()=>peek.classList.remove('on'))});
+addEventListener('pointermove',e=>{peek.style.left=(e.clientX-230)+'px';peek.style.top=e.clientY+'px'},{passive:true});
+$('#services').innerHTML=C.services.map((s,i)=>`<div class="sw" data-rv><span class="mono">0${i+1} / SERVICE</span><div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></div></div>`).join('');
+$('#skillList').innerHTML=C.skills.map(s=>`<li class="bar-r" data-rv style="--v:${s.level}%"><h3>${esc(s.name)}<small>${esc(s.note)}</small></h3><div class="track"><div class="fill"></div></div><b>${s.level}</b></li>`).join('');
+$('#steps').innerHTML=C.process.map((s,i)=>`<li data-rv><b>${pad(i+1)}</b><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></li>`).join('');
+let qi=0;const q=$('#quote'),show=()=>{const t=C.testimonials[qi];q.innerHTML=`<blockquote>${esc(t.q)}</blockquote><figcaption><b>${esc(t.who)}</b> — ${esc(t.role)}</figcaption>`;$('#qCount').textContent=pad(qi+1)+' / '+pad(C.testimonials.length)};
+$('#qNext').onclick=()=>{qi=(qi+1)%C.testimonials.length;show()};$('#qPrev').onclick=()=>{qi=(qi-1+C.testimonials.length)%C.testimonials.length;show()};show();
+$('#cTitle').innerHTML=esc(C.contact.title).replace('نطلّعها سوا','<em>نطلّعها سوا</em>');$('#cSub').textContent=C.contact.sub;
+U.form($('#form'));U.init();
+})();
