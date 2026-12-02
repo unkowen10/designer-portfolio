@@ -93,3 +93,4 @@ input:focus,textarea:focus{outline:0;border-color:var(--crim2)}.fld.bad input,.f
 .foot{display:flex;justify-content:space-between;align-items:center;padding:var(--s3) clamp(16px,4vw,48px);border-top:1px solid rgba(245,242,237,.18);color:var(--mut);flex-wrap:wrap;gap:12px}.foot button{padding:12px 16px;border:1px solid var(--mut);border-radius:99px;min-height:44px}.foot button:hover{background:var(--paper);color:var(--ink)}
 [data-rv]{opacity:0;transform:translateY(40px);transition:opacity .8s var(--ease) var(--d,0s),transform .8s var(--ease) var(--d,0s)}[data-rv].in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}[data-rv]{opacity:1;transform:none}.fill{width:var(--v)}}
+#photo img{width:100%;height:100%;object-fit:contain;object-position:center bottom;display:block}
