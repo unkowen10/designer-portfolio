@@ -1,0 +1,48 @@
+/* PURE — white minimal, hairlines, silence */
+html[data-theme=minimal]{--card:#ffffff;--paper2:#f6f5f2;--grain:0}
+html[data-theme=minimal] body::after{display:none}
+html[data-theme=minimal] .top{border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent);height:74px}
+html[data-theme=minimal] .hero{min-height:min(90svh,900px)}
+html[data-theme=minimal] .name{--nsz:clamp(70px,11vw,168px);font-weight:var(--fdw)}
+html[data-theme=minimal] .btn{border:1.5px solid var(--ink);box-shadow:none;border-radius:999px;padding:13px 34px}
+html[data-theme=minimal] .btn:hover{background:var(--ink);color:var(--bg);transform:none;box-shadow:none}
+html[data-theme=minimal] .btn:active{transform:none}
+html[data-theme=minimal] .btn.p{background:var(--crim);border-color:var(--crim);color:#fff}
+html[data-theme=minimal] .btn.p:hover{background:var(--ink);border-color:var(--ink)}
+html[data-theme=minimal] .hire{background:transparent;color:var(--fg);border:1.5px solid var(--ink);border-radius:999px}
+html[data-theme=minimal] .hire:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+html[data-theme=minimal] .ph{border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);box-shadow:none;border-radius:2px}
+html[data-theme=minimal] .disk{opacity:.14}
+html[data-theme=minimal] .badge{border:1px solid var(--ink);box-shadow:none;background:#fff;border-radius:999px}
+html[data-theme=minimal] .mini li{border-top:1px solid var(--ink)}
+html[data-theme=minimal] .mqw{border-block-width:1px}
+html[data-theme=minimal] .idx::after{height:1px;background:color-mix(in srgb,var(--ink) 30%,transparent)}
+html[data-theme=minimal] .hello::after{height:1px;background:color-mix(in srgb,var(--ink) 30%,transparent)}
+html[data-theme=minimal] .wc,html[data-theme=minimal] .sv,html[data-theme=minimal] .steps li,html[data-theme=minimal] .tq{border:1px solid color-mix(in srgb,var(--ink) 22%,transparent);box-shadow:none;border-radius:2px}
+html[data-theme=minimal] .wc:hover,html[data-theme=minimal] .sv:hover,html[data-theme=minimal] .steps li:hover{transform:none;box-shadow:none;border-color:var(--ink)}
+html[data-theme=minimal] .th{border-bottom:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}
+html[data-theme=minimal] [data-work=rows] .wc{border:0;border-bottom:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}
+html[data-theme=minimal] [data-work=rows] #works{border-top:1px solid var(--ink)}
+html[data-theme=minimal] [data-work=rows] .th{border-inline-start:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}
+html[data-theme=minimal] .tg span{border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;color:var(--mut);font-weight:500}
+html[data-theme=minimal] .stats{border:1px solid var(--ink)}
+html[data-theme=minimal] .st{border-inline-start:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}
+html[data-theme=minimal] .st:hover{background:transparent}
+html[data-theme=minimal] .st:hover b{color:var(--crim)}
+html[data-theme=minimal] .sk{border-top:1px solid var(--ink)}
+html[data-theme=minimal] .sl{border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+html[data-theme=minimal] .rail{border:1px solid color-mix(in srgb,var(--ink) 30%,transparent);height:6px;border-radius:999px}
+html[data-theme=minimal] .val{background:var(--crim)}
+html[data-theme=minimal] .ic{background:transparent;border:1.5px solid var(--ink);border-radius:50%}
+html[data-theme=minimal] .ic svg{stroke:var(--fg)}
+html[data-theme=minimal] .tabs button{border:1px solid var(--ink);border-radius:999px;background:#fff}
+html[data-theme=minimal] .tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+html[data-theme=minimal] .cpanel{border:1px solid var(--ink);box-shadow:none;border-radius:2px}
+html[data-theme=minimal] input,html[data-theme=minimal] textarea{border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:2px;background:#fff}
+html[data-theme=minimal] input:focus,html[data-theme=minimal] textarea:focus{border-color:var(--crim);box-shadow:none}
+html[data-theme=minimal] .foot button{border:1px solid var(--ink);border-radius:50%;background:#fff}
+html[data-theme=minimal] .foot button:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+html[data-theme=minimal] .back{background:#fff;color:var(--fg);border:1px solid var(--ink);box-shadow:none;border-radius:999px}
+html[data-theme=minimal] dl{border-top:1px solid var(--ink)}
+html[data-theme=minimal] .sec{padding-top:clamp(80px,12vw,160px)}
+html[data-theme=minimal] .wmark{-webkit-text-stroke-width:1px;opacity:.09}

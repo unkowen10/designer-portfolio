@@ -1,0 +1,33 @@
+/* ===== FX layer: scroll-driven presentation ===== */
+/* scroll progress bar */
+.prog{position:fixed;top:0;right:0;left:0;height:3px;z-index:97;background:transparent;pointer-events:none}
+.prog i{display:block;height:100%;width:0;background:var(--crim);transition:width .08s linear}
+/* reveal variants (assigned by selector; .in resets all) */
+[data-rv]{will-change:opacity,transform}
+.wc[data-rv]{transform:translateY(44px) scale(.96)}
+.sl[data-rv]{transform:translateX(-36px)}
+.sl[data-rv]:nth-child(even){transform:translateX(36px)}
+.sv[data-rv]{transform:translateY(36px) rotate(.6deg)}
+.steps li[data-rv]{transform:translateY(40px) scale(.94)}
+.st[data-rv]{transform:translateY(26px) scale(.95)}
+[data-rv].in{transform:none}
+/* clip reveal for headings + idx (added by fx.js) */
+[data-rv=clip]{opacity:0;transform:none;clip-path:inset(0 0 100% 0);transition:clip-path .8s cubic-bezier(.2,.7,.2,1) var(--d,0s),opacity .01s var(--d,0s)}
+[data-rv=clip].in{opacity:1;clip-path:inset(0 0 -10% 0)}
+/* parallax hooks */
+.pw .disk,[data-plx]{will-change:transform}
+/* sticky deck work layout: cards stack while scrolling */
+[data-work=stack] #works{display:grid;gap:22px}
+[data-work=stack] .wc{position:sticky;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+[data-work=stack] .wc:nth-child(1){top:80px}
+[data-work=stack] .wc:nth-child(2){top:96px}
+[data-work=stack] .wc:nth-child(3){top:112px}
+[data-work=stack] .wc:nth-child(4){top:128px}
+[data-work=stack] .wc:nth-child(5){top:144px}
+[data-work=stack] .wc:nth-child(6){top:160px}
+/* big section watermark parallax word */
+.wmark{position:absolute;font-family:var(--flat);font-size:clamp(90px,14vw,220px);line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--ink);opacity:.14;pointer-events:none;inset-inline-end:2%;top:10px;direction:ltr;z-index:0}
+.sec{position:relative}
+/* smooth image zoom already in base; add tilt-on-scroll subtle */
+@media(prefers-reduced-motion:reduce){[data-rv=clip]{clip-path:none;opacity:1}.prog{display:none}}
+html.qa [data-rv=clip]{opacity:1!important;clip-path:none!important}

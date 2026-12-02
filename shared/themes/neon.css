@@ -1,0 +1,44 @@
+/* NEON VOID — dark, glowing accents, terminal energy */
+html[data-theme=neon]{--card:#0c1017;--paper2:#0c1017}
+html[data-theme=neon] body{background:
+ radial-gradient(60% 40% at 85% -5%,color-mix(in srgb,var(--crim) 14%,transparent),transparent 70%),
+ radial-gradient(50% 35% at 5% 20%,color-mix(in srgb,var(--crim) 9%,transparent),transparent 70%),
+ var(--bg)}
+html[data-theme=neon] body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;background-image:linear-gradient(color-mix(in srgb,var(--crim) 12%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--crim) 12%,transparent) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(70% 60% at 50% 0%,#000 20%,transparent 80%)}
+html[data-theme=neon] main,html[data-theme=neon] .foot{position:relative;z-index:1}
+html[data-theme=neon] .top{background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(12px);border-bottom-color:var(--ink)}
+html[data-theme=neon] .logo i{color:var(--crim);text-shadow:0 0 14px var(--crim)}
+html[data-theme=neon] .hire{background:var(--crim);border-color:var(--crim);color:#04070b;box-shadow:0 0 22px color-mix(in srgb,var(--crim) 60%,transparent);border-radius:6px}
+html[data-theme=neon] .hire:hover{box-shadow:0 0 34px var(--crim)}
+html[data-theme=neon] .name{text-shadow:0 0 34px color-mix(in srgb,var(--crim) 30%,transparent)}
+html[data-theme=neon] .name .b{text-shadow:0 0 30px var(--crim)}
+html[data-theme=neon] .btn{border-color:var(--ink);border-radius:6px;background:var(--card);box-shadow:none;color:var(--fg)}
+html[data-theme=neon] .btn:hover{box-shadow:0 0 24px color-mix(in srgb,var(--crim) 45%,transparent);border-color:var(--crim);transform:translateY(-2px)}
+html[data-theme=neon] .btn:active{transform:none}
+html[data-theme=neon] .btn.p{background:var(--crim);color:#04070b;border-color:var(--crim);box-shadow:0 0 22px color-mix(in srgb,var(--crim) 55%,transparent)}
+html[data-theme=neon] .ph{border-color:color-mix(in srgb,var(--crim) 65%,var(--ink));border-radius:10px;box-shadow:0 0 44px color-mix(in srgb,var(--crim) 34%,transparent),10px 10px 0 rgba(0,0,0,.45)}
+html[data-theme=neon] .ph img{filter:saturate(1.15) contrast(1.06)}
+html[data-theme=neon] .disk{box-shadow:0 0 80px var(--crim);opacity:.9}
+html[data-theme=neon] .badge{background:var(--card);border-color:var(--ink);border-radius:999px;box-shadow:0 0 18px rgba(0,0,0,.5)}
+html[data-theme=neon] .badge i{background:#3ddc84}
+html[data-theme=neon] .mini li{border-top-color:var(--ink)}
+html[data-theme=neon] .wc,html[data-theme=neon] .sv,html[data-theme=neon] .steps li,html[data-theme=neon] .tq{border-color:var(--ink);border-radius:10px}
+html[data-theme=neon] .wc:hover,html[data-theme=neon] .sv:hover,html[data-theme=neon] .steps li:hover{box-shadow:0 0 30px color-mix(in srgb,var(--crim) 30%,transparent);border-color:color-mix(in srgb,var(--crim) 60%,var(--ink));transform:translateY(-4px)}
+html[data-theme=neon] .th{border-bottom-color:var(--ink)}
+html[data-theme=neon] .tg span{border-color:var(--ink);border-radius:999px;color:var(--mut)}
+html[data-theme=neon] .stats{border-color:var(--ink);border-radius:10px;overflow:hidden;background:var(--card)}
+html[data-theme=neon] .st{border-inline-start-color:var(--ink)}
+html[data-theme=neon] .st:hover{background:color-mix(in srgb,var(--crim) 12%,transparent)}
+html[data-theme=neon] .ic{border-radius:10px;border-color:var(--ink);box-shadow:0 0 18px color-mix(in srgb,var(--crim) 45%,transparent)}
+html[data-theme=neon] .rail{border-color:var(--ink);border-radius:999px;background:#0a0d12}
+html[data-theme=neon] .val{background:linear-gradient(90deg,color-mix(in srgb,var(--crim) 55%,#04070b),var(--crim));box-shadow:0 0 14px var(--crim)}
+html[data-theme=neon] .tabs button{border-color:var(--ink);border-radius:999px;background:var(--card)}
+html[data-theme=neon] .tabs button[aria-selected=true]{background:var(--crim);color:#04070b;border-color:var(--crim);box-shadow:0 0 18px color-mix(in srgb,var(--crim) 50%,transparent)}
+html[data-theme=neon] .cpanel{border-color:var(--ink);border-radius:14px;box-shadow:0 0 44px color-mix(in srgb,var(--crim) 22%,transparent)}
+html[data-theme=neon] input,html[data-theme=neon] textarea{background:#0a0d12;border-color:var(--ink);border-radius:8px}
+html[data-theme=neon] input:focus,html[data-theme=neon] textarea:focus{box-shadow:0 0 18px color-mix(in srgb,var(--crim) 45%,transparent)}
+html[data-theme=neon] .idx::after,html[data-theme=neon] .hello::after{background:var(--ink)}
+html[data-theme=neon] .foot button{border-color:var(--ink);border-radius:8px;background:var(--card)}
+html[data-theme=neon] .foot button:hover{background:var(--crim);color:#04070b;box-shadow:0 0 18px var(--crim)}
+html[data-theme=neon] .back{background:var(--card);color:var(--fg);border-color:var(--ink);border-radius:8px;box-shadow:none}
+html[data-theme=neon] .wmark{-webkit-text-stroke-color:var(--crim);opacity:.1}

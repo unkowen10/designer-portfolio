@@ -1,0 +1,41 @@
+/* BRUTAL — huge type, loud color, raw edges */
+html[data-theme=brutal]{--card:var(--bg);--grain:.05}
+html[data-theme=brutal] .top{border-bottom:4px solid var(--ink);height:76px}
+html[data-theme=brutal] .logo{font-size:30px}
+html[data-theme=brutal] .hire{border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-weight:900}
+html[data-theme=brutal] .hire:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--crim)}
+html[data-theme=brutal] .name{--nsz:clamp(76px,13vw,200px);--ls:-.01em;line-height:.92}
+html[data-theme=brutal] [data-hero=kinetic] .name{font-size:clamp(84px,17vw,280px)}
+html[data-theme=brutal] .btn{border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);font-weight:900;text-transform:uppercase;letter-spacing:.02em}
+html[data-theme=brutal] .btn:hover{transform:translate(-3px,-3px);box-shadow:10px 10px 0 var(--ink)}
+html[data-theme=brutal] .btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+html[data-theme=brutal] .ph{border:4px solid var(--ink);box-shadow:14px 14px 0 var(--crim)}
+html[data-theme=brutal] .ph img{filter:contrast(1.12) saturate(1.15)}
+html[data-theme=brutal] .disk{opacity:1}
+html[data-theme=brutal] .badge{border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);font-weight:900;transform:rotate(-2deg)}
+html[data-theme=brutal] .mini li{border-top:5px solid var(--ink)}
+html[data-theme=brutal] .mqw{border-block:3px solid var(--ink)}
+html[data-theme=brutal] .idx::after,.hello::after{height:3px}
+html[data-theme=brutal] h2{--hsz:clamp(44px,6.6vw,96px)}
+html[data-theme=brutal] .wc,html[data-theme=brutal] .sv,html[data-theme=brutal] .steps li,html[data-theme=brutal] .tq{border:3.5px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+html[data-theme=brutal] .wc:hover{transform:translate(-4px,-4px) rotate(-.5deg);box-shadow:13px 13px 0 var(--crim)}
+html[data-theme=brutal] .sv:hover,.steps li:hover{transform:translate(-4px,-4px) rotate(.5deg);box-shadow:12px 12px 0 var(--crim)}
+html[data-theme=brutal] .th{border-bottom:3.5px solid var(--ink)}
+html[data-theme=brutal] [data-work=rows] .wc{border:0;border-bottom:3.5px solid var(--ink);box-shadow:none}
+html[data-theme=brutal] [data-work=rows] #works{border-top:3.5px solid var(--ink)}
+html[data-theme=brutal] [data-work=rows] .th{border-inline-start:3.5px solid var(--ink)}
+html[data-theme=brutal] .tg span{border:2.5px solid var(--ink);font-weight:800}
+html[data-theme=brutal] .stats{border:3.5px solid var(--ink);box-shadow:10px 10px 0 var(--crim)}
+html[data-theme=brutal] .st{border-inline-start:3px solid var(--ink)}
+html[data-theme=brutal] .ic{border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+html[data-theme=brutal] .rail{border:3px solid var(--ink);height:16px}
+html[data-theme=brutal] .val{background:repeating-linear-gradient(-45deg,var(--crim) 0 10px,var(--ink) 10px 13px)}
+html[data-theme=brutal] .tabs button{border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-weight:800}
+html[data-theme=brutal] .tabs button[aria-selected=true]{background:var(--crim);color:#fff}
+html[data-theme=brutal] .cpanel{border:3.5px solid var(--ink);box-shadow:14px 14px 0 var(--crim)}
+html[data-theme=brutal] input,html[data-theme=brutal] textarea{border:3px solid var(--ink)}
+html[data-theme=brutal] input:focus,html[data-theme=brutal] textarea:focus{box-shadow:6px 6px 0 var(--crim)}
+html[data-theme=brutal] .foot button{border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+html[data-theme=brutal] .foot button:hover{background:var(--crim);transform:translate(-2px,-2px)}
+html[data-theme=brutal] .back{border:3px solid var(--ink);box-shadow:4px 4px 0 var(--crim)}
+html[data-theme=brutal] .wmark{-webkit-text-stroke-width:2.5px;opacity:.16}
