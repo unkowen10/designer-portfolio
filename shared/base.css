@@ -86,3 +86,4 @@ input,textarea{width:100%;background:var(--bg);color:var(--fg);border:var(--bw2)
 [data-hero=stack] .ht{display:contents}[data-hero=stack] .hello{order:-2;grid-column:1/-1;text-align:center}[data-hero=stack] .lead,[data-hero=stack] .btns,[data-hero=stack] .mini{grid-column:1}[data-hero=stack] .pw{grid-column:2;grid-row:3/span 3}
 @media(max-width:860px){[data-hero=stack] .pw{grid-column:1;grid-row:auto;order:-1}[data-hero=stack] .lead,[data-hero=stack] .btns,[data-hero=stack] .mini{grid-column:1}}
 .ph img{object-fit:cover;object-position:center bottom;filter:none}
+.ph svg{object-fit:unset}

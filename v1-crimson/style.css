@@ -94,3 +94,4 @@ input:focus,textarea:focus{outline:0;border-color:var(--crim2)}.fld.bad input,.f
 [data-rv]{opacity:0;transform:translateY(40px);transition:opacity .8s var(--ease) var(--d,0s),transform .8s var(--ease) var(--d,0s)}[data-rv].in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}[data-rv]{opacity:1;transform:none}.fill{width:var(--v)}}
 #photo img{width:100%;height:100%;object-fit:contain;object-position:center bottom;display:block}
+#photo{--acc:#c1121f}
