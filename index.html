@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tito Sumo — مصمم 3D ومواقع وبرزنتيشن</title>
+<meta name="description" content="بورتفوليو تيتو: تصميم 3D، مواقع، وعروض تقديمية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@300;500;800;900&family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<div class="glow" id="glow"></div>
+
+<div class="loader" id="loader"><div class="ld-num mono" id="ldNum">000</div><div class="ld-bar"><i id="ldBar"></i></div><div class="mono ld-tx">[ LOADING PORTFOLIO ]</div></div>
+
+<header class="nav glass">
+  <a class="logo" href="#top"><b>T</b>ito<span>.</span></a>
+  <nav>
+    <a href="#work3d">3D</a><a href="#web">مواقع</a><a href="#decks">برزنتيشن</a><a href="#about">عني</a>
+  </nav>
+  <a class="btn-pill" href="#contact">كلمني <i>↗</i></a>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="mono micro"><span>[ PORTFOLIO 2027 ]</span><span>01 / 06</span><span class="live"><u></u> متاح لشغل جديد</span></div>
+  <h1 class="mega">
+    <span class="l1">أصمّم</span>
+    <span class="l2 outline">بُعد تالت</span>
+    <span class="l3">وأبني<em> مواقع</em></span>
+  </h1>
+
+  <!-- PHOTO SLOT -->
+  <figure class="photo glass tilt" id="photoSlot" data-slot="photo">
+    <div class="photo-in">
+      <img id="photoImg" alt="Tito Sumo" hidden>
+      <div class="ph" id="photoPh">
+        <svg viewBox="0 0 200 240" aria-hidden="true"><defs><linearGradient id="pg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ff3b4e"/><stop offset="1" stop-color="#5b0a14"/></linearGradient></defs><circle cx="100" cy="85" r="42" fill="url(#pg)" opacity=".85"/><path d="M20 240c0-56 36-88 80-88s80 32 80 88z" fill="url(#pg)" opacity=".6"/></svg>
+        <span class="mono">[ صورتك هنا ]</span>
+      </div>
+    </div>
+    <figcaption class="mono"><span>TITO SUMO</span><span>3D · WEB · DECKS</span></figcaption>
+    <i class="chip c1 glass">3D</i><i class="chip c2 glass">UI</i><i class="chip c3 glass">PPT</i>
+  </figure>
+
+  <div class="hero-foot">
+    <p>مصمم بيحوّل الفكرة لشكل يتشاف ويتحس: مجسمات <b>3D</b>، مواقع بتتحرك، وعروض تقديمية تخلّي الناس تسمع للآخر.</p>
+    <div class="stats">
+      <div><b data-count="3">0</b><span class="mono">مجالات</span></div>
+      <div><b data-count="40">0</b><span class="mono">+ تصميم</span></div>
+      <div><b data-count="100">0</b><span class="mono">% شغف</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee"><div class="track mono">
+  <span>3D DESIGN</span><i>✦</i><span>WEB DESIGN</span><i>✦</i><span>PRESENTATIONS</span><i>✦</i><span>MOTION</span><i>✦</i><span>BRANDING</span><i>✦</i>
+  <span>3D DESIGN</span><i>✦</i><span>WEB DESIGN</span><i>✦</i><span>PRESENTATIONS</span><i>✦</i><span>MOTION</span><i>✦</i><span>BRANDING</span><i>✦</i>
+</div></div>
+
+<!-- 3D -->
+<section class="sec" id="work3d">
+  <div class="sec-h"><span class="mono idx">[ 01 ]</span><h2>شغل <em>3D</em></h2><p>مجسمات ومشاهد ورندرات. حط الصور أو الفيديوهات هنا.</p></div>
+  <div class="grid g3d" id="grid3d"></div>
+</section>
+
+<!-- WEB -->
+<section class="sec" id="web">
+  <div class="sec-h"><span class="mono idx">[ 02 ]</span><h2>مواقع <em>ويب</em></h2><p>كل موقع جوه إطار متصفح، واضغط عليه يفتح لايف.</p></div>
+  <div class="grid gweb" id="gridWeb"></div>
+</section>
+
+<!-- DECKS -->
+<section class="sec" id="decks">
+  <div class="sec-h"><span class="mono idx">[ 03 ]</span><h2>عروض <em>تقديمية</em></h2><p>شرايح مرتبة بتحكي قصة. اسحب يمين وشمال.</p></div>
+  <div class="rail" id="railDecks"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec about" id="about">
+  <div class="sec-h"><span class="mono idx">[ 04 ]</span><h2>عني <em>باختصار</em></h2></div>
+  <div class="about-g">
+    <div class="glass card big">
+      <span class="mono">// bio</span>
+      <p>أنا تيتو. بصمّم وببني حاجات شكلها قوي وشغالة صح. بحب التفاصيل الصغيرة: ظل رايق، خط واضح، وحركة بتيجي في وقتها.</p>
+      <small class="mono">النص ده مبدئي، هنعدله بكلامك.</small>
+    </div>
+    <div class="glass card skills">
+      <span class="mono">// toolkit</span>
+      <ul id="skills"></ul>
+    </div>
+    <div class="glass card proc">
+      <span class="mono">// process</span>
+      <ol><li>فكرة</li><li>سكتش</li><li>تصميم</li><li>تسليم</li></ol>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact">
+  <div class="mono micro"><span>[ 05 ]</span><span>CONTACT</span></div>
+  <h2 class="mega2">عندك فكرة؟<br><em>نطلّعها.</em></h2>
+  <div class="links">
+    <a class="btn-pill big" href="#" id="lnkMail">إيميل <i>↗</i></a>
+    <a class="btn-pill big ghost" href="#" id="lnkWa">واتساب <i>↗</i></a>
+    <a class="btn-pill big ghost" href="https://github.com/unkowen10" target="_blank" rel="noopener">GitHub <i>↗</i></a>
+  </div>
+</section>
+</main>
+<footer class="mono foot"><span>© 2027 TITO SUMO</span><span>MADE WITH LIGHT &amp; GLASS</span></footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
