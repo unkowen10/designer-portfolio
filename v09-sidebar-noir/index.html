@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تيتو سومو — بورتفوليو (Sidebar Noir)</title>
+<meta name="description" content="مصمم 3D ومواقع وعروض تقديمية. أعمال مختارة وطريقة شغل.">
+<meta name="theme-color" content="#1a150f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c01724'/%3E%3Ctext x='16' y='24' font-size='19' text-anchor='middle' fill='%23f7efdc' font-family='Arial' font-weight='900'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght%40700;900&family=IBM+Plex+Sans+Arabic:wght%40400;700&family=Anton&family=IBM+Plex+Mono:wght%40400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css">
+<style>:root{--bg:#1a150f;--fg:#f0e5cf;--mut:#b3a68c;--card:#241d13;--ink:#f0e5cf;--crim:#e02030;--paper2:#241d13;--grain:.09}:root{--fd:'Cairo',sans-serif;--fb:'IBM Plex Sans Arabic',system-ui,sans-serif;--flat:'Anton',sans-serif;--fm:'IBM Plex Mono',monospace;--fdw:900}@media(min-width:761px){.top{position:fixed;inset-block:0;inset-inline-start:0;width:104px;height:auto;flex-direction:column;justify-content:flex-start;gap:26px;padding:22px 0;border-bottom:0;border-inline-end:2px solid var(--ink);z-index:60}.logo{writing-mode:vertical-rl;font-size:20px}#nav{display:flex;flex-direction:column;gap:8px}#nav a{writing-mode:vertical-rl;padding:12px 8px}#nav a::after{inset:auto;top:12px;bottom:12px;left:2px;right:auto;width:2px;height:auto;transform:scaleY(0)}#nav a:hover::after{transform:scaleY(1)}.hire{writing-mode:vertical-rl;padding:16px 8px;margin-top:auto}main,.foot,.mqw,.mast{margin-inline-start:104px}.back{left:auto;right:14px}}.btn{background:#1a150f}.tabs button{background:#1a150f}input,textarea{background:#1a150f}.disk{box-shadow:0 0 110px rgba(224,32,48,.4)}.hire{background:#e02030;border-color:#e02030;color:#fff}.hire:hover{background:#f0e5cf;color:#1a150f;border-color:#f0e5cf}</style>
+</head>
+<body data-work="grid">
+<a class="skip" href="#work">تخطي للأعمال</a>
+<header class="top"><a class="logo" href="#top" aria-label="تيتو سومو">TAHA<i>.</i></a><nav id="nav" aria-label="الأقسام"></nav><a class="hire" href="#contact">كلمني</a></header>
+<div class="mast" id="mast"><span>العدد الأول</span><span>بورتفوليو — القاهرة</span><span id="mastYr"></span></div>
+<div class="mqw mtop" aria-hidden="true"><div class="mq" id="mqT"></div></div>
+<main id="top">
+<section class="hero" data-hero="split">
+  <div class="ht"><p class="hello">Portfolio — Issue 01</p><h1 class="name"><span id="nA"></span><span class="b" id="nB"></span></h1><p class="lead" id="lead"></p>
+    <div class="btns"><a class="btn p" href="#work">شوف الأعمال</a><a class="btn" href="#contact">ابدأ مشروع</a></div><ul class="mini" id="mini"></ul></div>
+  <div class="pw"><i class="disk" aria-hidden="true"></i><div class="ph" id="photo"></div><span class="tick tl"></span><span class="tick tr"></span><span class="tick bl"></span><span class="tick br"></span><span class="side" aria-hidden="true">TAHA</span><div class="badge"><i></i><span id="avTx"></span></div></div>
+</section>
+<div class="mqw" aria-hidden="true"><div class="mq" id="mq"></div></div>
+<section class="sec" id="about"><div class="g2"><div><p class="idx">01 / About</p><h2 id="aboutT"></h2></div><div class="abt" data-rv><p id="aboutP1"></p><p id="aboutP2"></p><dl id="facts"></dl></div></div><div class="stats" id="stats"></div></section>
+<section class="sec" id="work"><p class="idx">02 / Work</p><h2>أعمال مختارة<i class="dot">.</i></h2><div id="works"></div></section>
+<section class="sec" id="services"><p class="idx">03 / Services</p><h2>بشتغل في إيه<i class="dot">.</i></h2><div class="svc" id="svc"></div></section>
+<section class="sec" id="skills"><div class="g2"><div><p class="idx">04 / Skills</p><h2>الأدوات والمستوى<i class="dot">.</i></h2></div><ul class="sk" id="sk"></ul></div></section>
+<section class="sec" id="process"><p class="idx">05 / Process</p><h2>طريقة الشغل<i class="dot">.</i></h2><ol class="steps" id="steps"></ol></section>
+<section class="sec" id="words"><p class="idx">06 / Words</p><h2>قالوا إيه<i class="dot">.</i></h2><div class="tabs" role="tablist" id="tabs" aria-label="آراء العملاء"></div><figure class="tq" id="tq" aria-live="polite"></figure></section>
+<section class="sec" id="contact"><div class="cpanel"><div><p class="idx">07 / Contact</p><h2 id="cTitle"></h2><p class="csub" id="cSub"></p><div class="links"><a class="btn p" id="lnkMail" href="#">إيميل</a><a class="btn" id="lnkWa" href="#">واتساب</a><a class="btn" id="lnkGh" href="#" target="_blank" rel="noopener">GitHub</a></div></div>
+<form id="form" novalidate><div class="fld"><label for="f1">الاسم</label><input id="f1" name="name" data-f="name" autocomplete="name"><span class="err" role="alert"></span></div><div class="fld"><label for="f2">إيميل أو رقم</label><input id="f2" name="contact" data-f="contact" autocomplete="email"><span class="err" role="alert"></span></div><div class="fld"><label for="f3">عن المشروع</label><textarea id="f3" name="msg" rows="4" data-f="msg"></textarea><span class="err" role="alert"></span></div><button class="btn p" type="submit">ابعت الرسالة</button><p class="form-note" role="status"></p></form></div></section>
+</main>
+<footer class="foot"><span class="mono" id="yr"></span><script>document.getElementById('yr').textContent='© '+new Date().getFullYear()+' Tito Sumo — Cairo';var my=document.getElementById('mastYr');if(my)my.textContent=new Date().getFullYear();</script><button id="toTop" type="button" aria-label="لفوق">&#8593;</button></footer>
+<a class="back" href="../">All variants / Sidebar Noir</a>
+<script>window.THEME={"art": {"bg1": "#241d13", "bg2": "#1a150f", "a1": "#e02030", "a2": "#f0e5cf", "a3": "#e8b04b"}, "ph": "crop"}</script>
+<script src="../shared/content.js"></script><script src="../shared/art.js"></script><script src="../shared/common.js"></script><script src="../shared/page.js"></script>
+</body></html>
