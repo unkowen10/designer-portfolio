@@ -1,0 +1,6 @@
+/* Tito's self-hosted fonts — no external calls */
+@font-face{font-family:'AlanSans';src:url('fonts/AlanSans-VF.ttf') format('truetype-variations');font-weight:300 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Mabroum';src:url('fonts/Mabroum-VF.ttf') format('truetype-variations');font-weight:100 800;font-style:normal;font-display:swap}
+@font-face{font-family:'CEF Arabic';src:url('fonts/CEFArabic-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Tajarib';src:url('fonts/Tajarib-Regular.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Tajarib';src:url('fonts/Tajarib-Bold.otf') format('opentype');font-weight:700;font-style:normal;font-display:swap}

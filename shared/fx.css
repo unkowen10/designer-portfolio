@@ -26,7 +26,7 @@
 [data-work=stack] .wc:nth-child(5){top:144px}
 [data-work=stack] .wc:nth-child(6){top:160px}
 /* big section watermark parallax word */
-.wmark{position:absolute;font-family:var(--flat);font-size:clamp(90px,14vw,220px);line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--ink);opacity:.14;pointer-events:none;inset-inline-end:2%;top:10px;direction:ltr;z-index:0}
+.wmark{position:absolute;font-family:var(--flat);font-weight:var(--flw,800);font-size:clamp(90px,14vw,220px);line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--ink);opacity:.14;pointer-events:none;inset-inline-end:2%;top:10px;direction:ltr;z-index:0}
 .sec{position:relative}
 /* smooth image zoom already in base; add tilt-on-scroll subtle */
 @media(prefers-reduced-motion:reduce){[data-rv=clip]{clip-path:none;opacity:1}.prog{display:none}}

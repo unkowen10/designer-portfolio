@@ -19,7 +19,7 @@ body::after{content:"";position:fixed;inset:0;z-index:98;pointer-events:none;opa
 /* ===== top bar ===== */
 .mast{display:none}
 .top{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:0 var(--pad);height:66px;border-bottom:2px solid var(--ink);background:var(--bg);position:sticky;top:0;z-index:50}
-.logo{font-family:var(--flat);font-weight:400;font-size:24px;letter-spacing:.04em;direction:ltr;text-transform:uppercase}.logo i{color:var(--crim);font-style:normal}
+.logo{font-family:var(--flat);font-weight:var(--flw,800);font-size:24px;letter-spacing:.04em;direction:ltr;text-transform:uppercase}.logo i{color:var(--crim);font-style:normal}
 #nav{display:flex;gap:2px}#nav a{padding:8px 14px;font-size:15px;color:var(--mut);position:relative;min-height:40px;display:inline-flex;align-items:center}
 #nav a::after{content:"";position:absolute;bottom:2px;right:14px;left:14px;height:2px;background:var(--crim);transform:scaleX(0);transition:transform .3s}#nav a:hover{color:var(--fg)}#nav a:hover::after{transform:scaleX(1)}
 .hire{background:var(--ink);color:var(--bg);padding:10px 24px;font-weight:700;min-height:44px;display:inline-flex;align-items:center;border:2px solid var(--ink);transition:.25s}
